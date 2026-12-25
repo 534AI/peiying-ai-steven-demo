@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #f6f7f9;
+  color: #1d2939;
+  font-family: Arial, "Microsoft JhengHei", "Microsoft YaHei", sans-serif;
+  font-size: 14px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+@layer components {
+  .input {
+    @apply border border-border rounded-md px-3 py-2 bg-white text-text w-full outline-none focus:border-brand;
+  }
+}

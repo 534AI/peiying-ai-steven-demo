@@ -1,0 +1,44 @@
+# Secrets / environment (NEVER commit .env)
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+npm-debug.log*
+
+# Database & runtime data
+*.db
+*.db.bak*
+*.sqlite
+*.sqlite3
+uploads/
+test_uploads/
+.trash/
+apps/api/_test_gaps.py
+
+# Logs
+*.log
+launch_*.log
+backend_*.log
+
+# WorkBuddy internal memory
+.workbuddy/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

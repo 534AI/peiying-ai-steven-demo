@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+envs/
+
+# 本地数据库与上传（测试/开发产物）
+*.db
+test_uploads/
+uploads/*
+!uploads/.gitkeep
+
+# 环境变量
+.env
+
+# 测试缓存
+.pytest_cache/
